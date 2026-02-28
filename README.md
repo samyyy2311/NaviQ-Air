@@ -1,15 +1,15 @@
 # NaviQ Air 🌫️
 **ML-Powered Air Quality Intelligence for Pune**
 
-Built by **Wild Impala · Samarth Lad** — AMD Slingshot 2026
+Built by **Wild Impala · Samarth Lad, Mehul Mahajan, Atharva Garud** - AMD Slingshot 2026
 
-> *Navigate Your Air — Real CPCB data, ward-level AQI, XGBoost predictions, and health-first decision tools.*
+> *Navigate Your Air - Real CPCB data, ward-level AQI, XGBoost predictions, and health-first decision tools.*
 
 ---
 
 ## What is NaviQ?
 
-NaviQ Air turns **8,010 hours of real CPCB Pune sensor data** into actionable health intelligence. It tells you when to go outside, why your ward is polluted, and what city interventions would reduce AQI the most — all powered by a trained XGBoost model with SHAP explainability.
+NaviQ Air turns **8,010 hours of real CPCB Pune sensor data** into actionable health intelligence. It tells you when to go outside, why your ward is polluted, and what city interventions would reduce AQI the most - all powered by a trained XGBoost model with SHAP explainability.
 
 ---
 
@@ -37,7 +37,7 @@ npm run dev
 ```
 
 ### Backend (optional)
-The frontend works fully offline — all fallbacks are pre-computed from real CPCB data.
+The frontend works fully offline - all fallbacks are pre-computed from real CPCB data.
 ```bash
 cd naviq-backend
 pip install -r requirements.txt
@@ -96,8 +96,8 @@ NaviQ/
 ## ML & Key Findings
 
 - **XGBoost** trained on 2024 CPCB hourly data · SHAP values for explainability
-- **CO is 3.51× higher** on polluted vs clean days — strongest single AQI predictor
-- **November 2024:** 80% of readings were Severe (AQI ≥ 301) — Diwali + crop burning
+- **CO is 3.51× higher** on polluted vs clean days - strongest single AQI predictor
+- **November 2024:** 80% of readings were Severe (AQI ≥ 301) - Diwali + crop burning
 - **Safest daily window:** 6 PM · **Peak pollution:** 10 AM (morning rush + inversion)
 
 ---
