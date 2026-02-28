@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Top-left: green dot (Good) -->
+  <circle cx="8" cy="8" r="6" fill="#22c55e" opacity="0.92"/>
+  <!-- Top-right: amber dot with inner ring (Moderate) -->
+  <circle cx="24" cy="8" r="6" fill="#f59e0b" opacity="0.92"/>
+  <circle cx="24" cy="8" r="3.5" fill="#fff" opacity="0.45"/>
+  <circle cx="24" cy="8" r="2" fill="#f59e0b" opacity="0.92"/>
+  <!-- Bottom-left: orange dot (Poor) -->
+  <circle cx="8" cy="24" r="6" fill="#f97316" opacity="0.92"/>
+  <!-- Bottom-right: red dot (Severe) -->
+  <circle cx="24" cy="24" r="6" fill="#ef4444" opacity="0.92"/>
+</svg>

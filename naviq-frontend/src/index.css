@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg:      #f5f6f8;
+  --surface: #ffffff;
+  --border:  #e8eaed;
+  --border-2:#d1d5db;
+
+  --text-1: #111827;
+  --text-2: #6b7280;
+  --text-3: #9ca3af;
+
+  --good:      #16a34a; --good-bg:  rgba(22,163,74,0.08);  --good-bd:  rgba(22,163,74,0.2);
+  --sat:       #65a30d; --sat-bg:   rgba(101,163,13,0.08); --sat-bd:   rgba(101,163,13,0.2);
+  --mod:       #d97706; --mod-bg:   rgba(217,119,6,0.08);  --mod-bd:   rgba(217,119,6,0.2);
+  --poor:      #ea580c; --poor-bg:  rgba(234,88,12,0.08);  --poor-bd:  rgba(234,88,12,0.2);
+  --vpoor:     #dc2626; --vpoor-bg: rgba(220,38,38,0.08);  --vpoor-bd: rgba(220,38,38,0.2);
+  --sev:       #9f1239; --sev-bg:   rgba(159,18,57,0.08);  --sev-bd:   rgba(159,18,57,0.2);
+
+  --blue:   #2563eb;
+  --amd:    #ED1C24;
+
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm: 0 1px 4px rgba(0,0,0,0.06), 0 2px 8px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.10);
+
+  --r: 14px; --r-sm: 9px; --r-lg: 20px;
+  --ease: cubic-bezier(0.4,0,0.2,1);
+  --t: 0.18s;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  background:var(--bg);
+  color:var(--text-1);
+  font-family:'Inter',-apple-system,sans-serif;
+  font-size:14px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
+
+.mono{font-family:'JetBrains Mono',monospace}
+
+.card{
+  background:var(--surface);
+  border-radius:var(--r);
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-sm);
+  transition:box-shadow var(--t) var(--ease), transform var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+.card:hover{box-shadow:var(--shadow-md);transform:translateY(-1px)}
+
+.label{
+  font-size:10px;font-weight:600;
+  letter-spacing:.8px;text-transform:uppercase;
+  color:var(--text-3);
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes liveBlink{0%,100%{opacity:1}50%{opacity:.25}}
+
+.fu {animation:fadeUp .32s var(--ease) both}
+.fu1{animation:fadeUp .32s .04s var(--ease) both}
+.fu2{animation:fadeUp .32s .08s var(--ease) both}
+.fu3{animation:fadeUp .32s .12s var(--ease) both}
+.fu4{animation:fadeUp .32s .16s var(--ease) both}
+.blink{animation:liveBlink 2s ease-in-out infinite}
